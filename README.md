@@ -9,7 +9,7 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![PyPI package](https://img.shields.io/pypi/v/daplug-ddb?color=blue&label=pypi%20package)](https://pypi.org/project/daplug-ddb/)
 [![License](https://img.shields.io/badge/license-apache%202.0-blue)](LICENSE)
-[![Contributions](https://img.shields.io/badge/contributions-welcome-blue)](https://github.com/paulcruse3/daplug-ddb/issues)
+[![Contributions](https://img.shields.io/badge/contributions-welcome-blue)](https://github.com/dual/daplug-ddb/issues)
 
 `daplug-ddb` is a lightweight package that provides schema-aware CRUD helpers, batch utilities, and optional SNS publishing so you can treat DynamoDB as a structured datastore without rewriting boilerplate for every project.
 
@@ -442,7 +442,7 @@ adapter.insert(
 ### Environment Setup
 
 ```bash
-git clone https://github.com/paulcruse3/daplug-ddb.git
+git clone https://github.com/dual/daplug-ddb.git
 cd daplug-ddb
 pipenv install --dev
 ```
